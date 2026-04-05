@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>gnaneswar| my Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated background -->
+  <canvas id="vfx-bg"></canvas>
+
+  <header class="nav">
+    <div class="logo">gnaneswar<span>.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I’m <span>gnaneswar</span></h1>
+      <h2 class="typing">beginner Coder • VFX Enthusiast • Designer • editer </h2>
+      <p>
+       I’m a creative developer and VFX enthusiast.
+I combine code, design, and animation to build engaging experiences.
+Continuously learning and refining my craft.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn ghost">Hire Me</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <h3>2+</h3>
+          <p>Years coding</p>
+        </div>
+        <div>
+          <h3>10+</h3>
+          <p>Projects shipped</p>
+        </div>
+        <div>
+          <h3>3</h3>
+          <p>Core stacks</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="glow-orb"></div>
+      <img src="photo/gnaneswar.png" alt="Your portrait" />
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-subtitle">
+      A selection of my best work in web, graphics, and interactive experiences.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-tag">Web App</div>
+        <h3>Project One</h3>
+        <p>
+          High-performance dashboard with real-time charts and smooth animations.
+        </p>
+        <div class="card-tech">
+          <span>React</span><span>Node</span><span>Chart.js</span>
+        </div>
+        <a href="#" class="card-link" target="_blank">Live Demo →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-tag">VFX Landing</div>
+        <h3>Neon Studio</h3>
+        <p>
+          Cinematic landing page with parallax, glow effects, and motion graphics.
+        </p>
+        <div class="card-tech">
+          <span>GSAP</span><span>Three.js</span><span>Figma</span>
+        </div>
+        <a href="#" class="card-link" target="_blank">Live Demo →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-tag">Design + Code</div>
+        <h3>Portfolio 2.0</h3>
+        <p>
+          Fully responsive personal site with custom 3D visuals and dark mode.
+        </p>
+        <div class="card-tech">
+          <span>Next.js</span><span>Framer Motion</span><span>Tailwind</span>
+        </div>
+        <a href="#" class="card-link" target="_blank">Live Demo →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-layout">
+      <p>
+        I’m a front-end developer passionate about animation and interaction.
+I mix clean code with creative visuals.
+Always aiming to make interfaces feel smooth and alive.
+      <ul class="skills-list">
+        <li><span>Frontend:</span> HTML, CSS, JavaScript </li>
+        <li><span>Animation:</span> Framer Motion, CSS VFX</li>
+        <li><span>Design:</span> Figma, Photoshop, after effects</li>
+        <li><span>Tools:</span> Github, VS Code, Webpack/Vite, linux</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="section-title">Let’s Work Together</h2>
+    <p class="section-subtitle">
+      Have a project in mind or want to collaborate? Drop a message.
+    </p>
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+      </div>
+      <input type="text" placeholder="Subject" required />
+      <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 gnaneswar. Built with passion and a bit of VFX.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
